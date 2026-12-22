@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Loopdesk — support inbox that answers itself</title>
+  <meta name="description" content="Loopdesk is a shared inbox for small support teams: AI drafts, saved replies, and customer context in one thread. Self-built demo by Eng Saber." />
+  <meta name="theme-color" content="#0b0f1a" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%236d5efc'/><circle cx='32' cy='32' r='13' fill='none' stroke='white' stroke-width='6'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="demo-bar" role="note"><strong>Demo</strong> A sample product page built by <b>Eng Saber</b> to show front-end work. Loopdesk is not a real company.</div>
+
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"></span>Loopdesk</a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="link-quiet" href="#pricing">Sign in</a>
+        <a class="btn btn-primary" href="#cta">Start free</a>
+      </div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#cta">Start free</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <span class="pill"><span class="dot"></span> Now with AI drafts that learn your tone</span>
+        <h1>The support inbox<br /><span class="grad">that answers itself.</span></h1>
+        <p class="lead">Loopdesk puts every customer email, chat and social DM in one thread, then drafts the reply your team would have written. Faster answers, calmer agents, happier customers.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#cta">Start free — 14 days</a>
+          <a class="btn btn-outline btn-lg" href="#how">See how it works</a>
+        </div>
+        <p class="hero-note">No credit card. Set up in about 4 minutes.</p>
+
+        <div class="app-preview" role="img" aria-label="Preview of the Loopdesk inbox interface">
+          <div class="app-bar"><span></span><span></span><span></span><em>inbox · loopdesk</em></div>
+          <div class="app-body">
+            <aside class="app-list">
+              <div class="app-item active"><b>Amira H.</b><span>Where is my order?</span></div>
+              <div class="app-item"><b>Omar K.</b><span>Refund for #4471</span></div>
+              <div class="app-item"><b>Nadia S.</b><span>Changing my plan</span></div>
+              <div class="app-item"><b>Youssef A.</b><span>Invoice request</span></div>
+            </aside>
+            <div class="app-thread">
+              <div class="bubble them">Hi! I ordered on Friday and the tracking link still says "preparing". Can you check?</div>
+              <div class="bubble draft"><span class="draft-tag">AI draft · 92% confidence</span>Hi Amira — your parcel left our warehouse this morning and tracking updates within 24h. Your order arrives Thursday. Anything else I can check for you?</div>
+              <div class="app-actions"><button type="button">Send</button><button type="button" class="ghost">Edit</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="logos">
+      <div class="container">
+        <p>Teams of 3 to 40 use Loopdesk to handle</p>
+        <div class="logo-row"><span>mint&nbsp;studio</span><span>Kaya&nbsp;Store</span><span>balad&nbsp;foods</span><span>orbit&nbsp;clinic</span><span>nour&nbsp;academy</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Features</span>
+          <h2>Everything a small team needs. Nothing it doesn't.</h2>
+        </header>
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="f-icon">◈</div>
+            <h3>One inbox, every channel</h3>
+            <p>Email, live chat, WhatsApp and Instagram DMs land in the same thread, so nobody answers twice.</p>
+          </article>
+          <article class="feature">
+            <div class="f-icon">✦</div>
+            <h3>Drafts in your voice</h3>
+            <p>Loopdesk reads past replies and writes a draft that sounds like your team. You edit, or hit send.</p>
+          </article>
+          <article class="feature">
+            <div class="f-icon">◎</div>
+            <h3>Customer context built in</h3>
+            <p>Orders, plan and past tickets appear next to the message. No tab switching, no "can you confirm your email?"</p>
+          </article>
+          <article class="feature">
+            <div class="f-icon">⏱</div>
+            <h3>Reply-time targets</h3>
+            <p>Set a target per channel and see, in one number, whether the team is keeping its promise today.</p>
+          </article>
+          <article class="feature">
+            <div class="f-icon">⇄</div>
+            <h3>Assignment that makes sense</h3>
+            <p>Route by topic, language or workload. Everyone sees what is theirs, and what is about to be late.</p>
+          </article>
+          <article class="feature">
+            <div class="f-icon">⌘</div>
+            <h3>Saved replies that stay fresh</h3>
+            <p>Shared macros, with a nudge when a policy changes so old answers stop going out.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how" id="how">
+      <div class="container how-grid">
+        <div>
+          <span class="eyebrow">How it works</span>
+          <h2>Connect, learn, send.</h2>
+          <ol class="steps">
+            <li><b>Connect your channels.</b><span>Forward support@yourdomain.com or link your chat widget. Five minutes, no code.</span></li>
+            <li><b>Loopdesk learns your tone.</b><span>It reads your last 200 replies and builds a house style per agent.</span></li>
+            <li><b>Your team sends.</b><span>Drafts arrive with sources attached. Approve, edit, or turn drafting off per inbox.</span></li>
+          </ol>
+        </div>
+        <div class="how-card">
+          <div class="metric"><span>Median first reply</span><b>4m 12s</b><em>−63% vs. last month</em></div>
+          <div class="metric"><span>Drafts sent unchanged</span><b>71%</b><em>of all replies</em></div>
+          <div class="metric"><span>CSAT this week</span><b>4.8/5</b><em>312 ratings</em></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Pricing</span>
+          <h2>Priced per agent, not per "seat tier".</h2>
+          <div class="toggle" role="group" aria-label="Billing period">
+            <button type="button" class="toggle-btn is-on" data-period="monthly">Monthly</button>
+            <button type="button" class="toggle-btn" data-period="yearly">Yearly <small>−20%</small></button>
+          </div>
+        </header>
+        <div class="price-grid">
+          <article class="price-card">
+            <h3>Solo</h3>
+            <p class="price"><span class="amount" data-monthly="19" data-yearly="15">$19</span><small>/agent/month</small></p>
+            <ul>
+              <li>1 inbox, 2 channels</li>
+              <li>AI drafts</li>
+              <li>Saved replies</li>
+              <li>Email support</li>
+            </ul>
+            <a class="btn btn-outline" href="#cta">Start free</a>
+          </article>
+          <article class="price-card featured">
+            <span class="badge">Most teams</span>
+            <h3>Team</h3>
+            <p class="price"><span class="amount" data-monthly="39" data-yearly="31">$39</span><small>/agent/month</small></p>
+            <ul>
+              <li>Unlimited channels</li>
+              <li>Assignment rules</li>
+              <li>Reply-time targets</li>
+              <li>Customer context panel</li>
+              <li>Priority chat support</li>
+            </ul>
+            <a class="btn btn-primary" href="#cta">Start free</a>
+          </article>
+          <article class="price-card">
+            <h3>Scale</h3>
+            <p class="price"><span class="amount" data-monthly="69" data-yearly="55">$69</span><small>/agent/month</small></p>
+            <ul>
+              <li>Everything in Team</li>
+              <li>SSO and audit log</li>
+              <li>Custom AI tone per brand</li>
+              <li>99.9% uptime SLA</li>
+            </ul>
+            <a class="btn btn-outline" href="#cta">Talk to us</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quotes">
+      <div class="container quote-grid">
+        <blockquote>
+          <p>"We answer the same day now, with two people instead of five. The drafts are the whole reason."</p>
+          <footer><b>Amira Halabi</b><span>Head of Support, Kaya Store</span></footer>
+        </blockquote>
+        <blockquote>
+          <p>"I was ready to hire another agent. We bought Loopdesk instead, and the queue is flat."</p>
+          <footer><b>Tarek Nassar</b><span>Founder, balad foods</span></footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container faq-grid">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2>Questions people actually ask.</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Does the AI answer without a human?</summary>
+            <p>No. Loopdesk drafts; a person sends. You can enable auto-send for one narrow topic at a time once you trust it.</p>
+          </details>
+          <details>
+            <summary>What happens to our data?</summary>
+            <p>Conversations stay in your workspace and are never used to train shared models. You can export or delete everything from settings.</p>
+          </details>
+          <details>
+            <summary>Can we keep our support email address?</summary>
+            <p>Yes. Forward support@yourdomain.com to Loopdesk, or connect the mailbox directly and keep sending from the same address.</p>
+          </details>
+          <details>
+            <summary>How long does setup take?</summary>
+            <p>About four minutes to connect a channel. Drafts get better after the first few dozen replies.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="cta">
+      <div class="container cta-inner">
+        <h2>Try the inbox for 14 days.</h2>
+        <p>Connect one channel, see the drafts, decide. No card, no call.</p>
+        <form class="cta-form" id="cta-form" novalidate>
+          <label class="sr-only" for="work-email">Work email</label>
+          <input id="work-email" name="email" type="email" placeholder="you@company.com" required />
+          <button class="btn btn-primary" type="submit">Start free</button>
+        </form>
+        <p class="cta-msg" id="cta-msg" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"></span>Loopdesk</a>
+        <p>A demo product page built by Eng Saber, front-end developer and UI designer, to show layout, interaction and responsive work.</p>
+      </div>
+      <div><h4>Product</h4><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+      <div><h4>Company</h4><a href="#top">About</a><a href="#top">Careers</a><a href="#top">Contact</a></div>
+    </div>
+    <div class="container copyright">© <span id="year"></span> Loopdesk demo. All product names are fictional.</div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
