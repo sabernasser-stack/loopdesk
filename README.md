@@ -4,6 +4,8 @@ A dark, conversion-focused landing page for a fictional customer-support product
 
 ![Preview](docs/preview.png)
 
+**Live demo:** https://sabernasser-stack.github.io/loopdesk/
+
 **This is a self-built demo.** Loopdesk is not a real company, the testimonials are written examples, and the signup form submits nothing.
 
 ## What it demonstrates
