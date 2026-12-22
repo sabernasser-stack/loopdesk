@@ -1,8 +1,8 @@
 # Loopdesk — SaaS product landing page
 
-A dark, conversion-focused landing page for a fictional customer-support product: hero, in-app preview, feature grid, pricing with a monthly/yearly toggle, testimonials, FAQ accordion and an email capture form.
+![Loopdesk at work: the hero, the feature grid, and the pricing toggle switching between monthly and yearly](docs/preview.gif)
 
-![Preview](docs/preview.png)
+A dark, conversion-focused landing page for a fictional customer-support product: hero, in-app preview, feature grid, pricing with a monthly/yearly toggle, testimonials, FAQ accordion and an email capture form.
 
 **Live demo:** https://sabernasser-stack.github.io/loopdesk/
 
